@@ -58,7 +58,7 @@ namespace Vortx
 
 		if (!parent.has_value())
 		{
-			index = max(0u, min((uint32_t)children.size(), index));
+			index = std::max(0u, std::min((uint32_t)children.size(), index));
 
 			children.emplace(children.begin() + index, transform);
 		}
@@ -66,7 +66,7 @@ namespace Vortx
 		{
 			TransformData& data_parent = parent.value().Data();
 
-			index = max(0u, min((uint32_t)data_parent.children.size(), index));
+			index = std::max(0u, std::min((uint32_t)data_parent.children.size(), index));
 
 			data_parent.children.emplace(data_parent.children.begin() + index, transform);
 

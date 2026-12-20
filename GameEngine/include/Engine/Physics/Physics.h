@@ -8,6 +8,7 @@
 
 #include <vector>
 #include <functional>
+#include <cfloat>
 
 // Physics2D is a static manager in the same vein as Time/PlayModeManager/
 // ScriptSystem: no instances, engine-lifetime state, driven once per frame

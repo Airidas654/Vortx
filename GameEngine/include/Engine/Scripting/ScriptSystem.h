@@ -4,6 +4,7 @@
 #include "Components/ComponentScript.h"
 
 #include <string>
+#include <cstdlib>
 
 namespace Vortx
 {

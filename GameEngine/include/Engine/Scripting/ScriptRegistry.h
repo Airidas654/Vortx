@@ -3,6 +3,7 @@
 #include "Scripting/ScriptInstance.h"
 #include <string>
 #include <unordered_map>
+#include <cstdlib>
 
 namespace Vortx
 {

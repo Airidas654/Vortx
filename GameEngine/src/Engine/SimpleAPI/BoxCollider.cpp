@@ -1,9 +1,9 @@
-#include "SimpleAPI\BoxCollider.h"
+#include "SimpleAPI/BoxCollider.h"
 
-#include "Components\ComponentBoxCollider.h"
-#include "SimpleAPI\Rigidbody.h"
-#include "SimpleAPI\Transform.h"
-#include "SimpleAPI\Math.h"
+#include "Components/ComponentBoxCollider.h"
+#include "SimpleAPI/Rigidbody.h"
+#include "SimpleAPI/Transform.h"
+#include "SimpleAPI/Math.h"
 
 namespace Vortx
 {

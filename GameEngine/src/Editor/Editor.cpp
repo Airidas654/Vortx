@@ -12,16 +12,16 @@
 #include "Project.h"
 #include "PlayModeManager.h"
 #include "SerializerLoader.h"
-#include "Scripting\ScriptRegistry.h"
+#include "Scripting/ScriptRegistry.h"
 #include "Assets/AudioAsset.h"
 #include "Assets/FontAsset.h"
 #include "Assets/TextureAsset.h"
 #include "Renderer/OpenGLRenderDevice.h"
 #include "Renderer/GameViewport.h"
-#include "SimpleAPI\Renderer.h"
+#include "SimpleAPI/Renderer.h"
 #include "SimpleAPI/InputManager.h"
 #include "Core/WindowManager.h"
-#include "Renderer\SpriteRendererSystem.h"
+#include "Renderer/SpriteRendererSystem.h"
 #include "AssetPropertiesLoader.h"
 #include "Physics/Physics.h"
 
@@ -46,7 +46,7 @@ bool Editor::autoCompile = false;
 std::string Editor::cmakePath = "";
 DynamicLibrary Editor::gameLib;
 
-GLFWwindow* CreateWindow()
+GLFWwindow* CreateEditorWindow()
 {
     if (!WindowManager::Init())
         return nullptr;
@@ -198,7 +198,7 @@ void Editor::Compile()
         std::string buildCmd =
             "\"" + cmakePath + "\" --build \"" + path.string() +
             "/build\" --config "+
-#ifdef _DEBUG
+#ifdef VORTX_DEBUG
             "Debug";
 #else
             "Release";
@@ -243,7 +243,7 @@ void Editor::Start(Engine& engine)
 
     LoadSettings();
 
-    GLFWwindow* window = CreateWindow();
+    GLFWwindow* window = CreateEditorWindow();
 
     if (!window) return;
 

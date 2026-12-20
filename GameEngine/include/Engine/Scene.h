@@ -9,6 +9,10 @@
 
 #include <optional>
 #include <string>
+#include <vector>
+#include <memory>
+#include <unordered_map>
+#include <algorithm>
 
 namespace Vortx
 {

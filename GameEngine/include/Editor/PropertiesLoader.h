@@ -9,6 +9,9 @@
 #include <unordered_map>
 #include <optional>
 #include <map>
+#include <cstring>
+#include <cctype>
+#include <algorithm>
 
 using namespace Vortx;
 

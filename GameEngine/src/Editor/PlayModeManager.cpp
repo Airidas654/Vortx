@@ -5,7 +5,7 @@
 
 #include "Scene.h"
 #include "PropertiesLoader.h"
-#include "Scripting\ScriptSystem.h"
+#include "Scripting/ScriptSystem.h"
 
 PlayState PlayModeManager::state = PlayState::Editing;
 std::vector<uint8_t> PlayModeManager::snapshot;

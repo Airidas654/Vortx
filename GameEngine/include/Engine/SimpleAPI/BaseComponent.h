@@ -4,7 +4,7 @@
 
 #include <type_traits>
 
-//#include "Scripting\ScriptBase.h"
+//#include "Scripting/ScriptBase.h"
 
 namespace Vortx
 {

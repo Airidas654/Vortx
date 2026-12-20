@@ -1,9 +1,9 @@
-#include "SimpleAPI\CircleCollider.h"
+#include "SimpleAPI/CircleCollider.h"
 
-#include "Components\ComponentCircleCollider.h"
-#include "SimpleAPI\Rigidbody.h"
-#include "SimpleAPI\Transform.h"
-#include "SimpleAPI\Math.h"
+#include "Components/ComponentCircleCollider.h"
+#include "SimpleAPI/Rigidbody.h"
+#include "SimpleAPI/Transform.h"
+#include "SimpleAPI/Math.h"
 
 namespace Vortx
 {

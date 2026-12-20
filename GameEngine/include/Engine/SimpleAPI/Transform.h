@@ -8,6 +8,7 @@
 #include <glm/glm.hpp>
 
 #include <optional>
+#include <cmath>
 
 namespace Vortx
 {

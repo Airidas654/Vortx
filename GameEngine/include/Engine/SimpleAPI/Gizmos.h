@@ -2,6 +2,8 @@
 
 #include "EngineAPI.h"
 
+#include <vector>
+
 #include <glm/glm.hpp>
 
 namespace Vortx
